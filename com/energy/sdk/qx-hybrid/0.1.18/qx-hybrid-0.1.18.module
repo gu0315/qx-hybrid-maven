@@ -1,0 +1,222 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.energy.sdk",
+    "module": "qx-hybrid",
+    "version": "0.1.18",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.exifinterface",
+          "module": "exifinterface",
+          "version": {
+            "requires": "1.3.7"
+          }
+        },
+        {
+          "group": "com.google.zxing",
+          "module": "core",
+          "version": {
+            "requires": "3.5.2"
+          }
+        },
+        {
+          "group": "com.journeyapps",
+          "module": "zxing-android-embedded",
+          "version": {
+            "requires": "4.3.0"
+          }
+        },
+        {
+          "group": "com.github.aicareles",
+          "module": "Android-BLE",
+          "version": {
+            "requires": "3.3.1"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qx-hybrid-0.1.18.aar",
+          "url": "qx-hybrid-0.1.18.aar",
+          "size": 307244,
+          "sha512": "6fcc1d165dd2028e4f6e0032462d104dd494c9d2341a52953cdbd63f2c957e9f9f4b7658441fcf4b58f2b9b980ec126d97115f63520e73214f001adf47f693d5",
+          "sha256": "a69b61e9dcab8f42a14896dc72fb166194757072b67e18c79d0333f97f4ad7fb",
+          "sha1": "5411fce57f381b6bcb86136db3b7559f4918c7ab",
+          "md5": "a282a08d18a6c3e45209954a141bebde"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.exifinterface",
+          "module": "exifinterface",
+          "version": {
+            "requires": "1.3.7"
+          }
+        },
+        {
+          "group": "com.google.zxing",
+          "module": "core",
+          "version": {
+            "requires": "3.5.2"
+          }
+        },
+        {
+          "group": "com.journeyapps",
+          "module": "zxing-android-embedded",
+          "version": {
+            "requires": "4.3.0"
+          }
+        },
+        {
+          "group": "com.github.aicareles",
+          "module": "Android-BLE",
+          "version": {
+            "requires": "3.3.1"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qx-hybrid-0.1.18.aar",
+          "url": "qx-hybrid-0.1.18.aar",
+          "size": 307244,
+          "sha512": "6fcc1d165dd2028e4f6e0032462d104dd494c9d2341a52953cdbd63f2c957e9f9f4b7658441fcf4b58f2b9b980ec126d97115f63520e73214f001adf47f693d5",
+          "sha256": "a69b61e9dcab8f42a14896dc72fb166194757072b67e18c79d0333f97f4ad7fb",
+          "sha1": "5411fce57f381b6bcb86136db3b7559f4918c7ab",
+          "md5": "a282a08d18a6c3e45209954a141bebde"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qx-hybrid-0.1.18-sources.jar",
+          "url": "qx-hybrid-0.1.18-sources.jar",
+          "size": 108495,
+          "sha512": "e4280a28b397f36ee7259cac59156fbd94961d68f7241dfb2fd5e38819047befe6f900e51b05dde00bac27b80b960bde59e31e4fd6770ea5a39fd347ddcfea85",
+          "sha256": "901cf59d1f3956c87e11abadb8baa13081a8e59b7b4a4d5bd4c86ee1595ba90a",
+          "sha1": "37db2dee5bff2d6d5451b7ad564d71420573022c",
+          "md5": "f2b60a935aa2add1cd9e1718eb5909a3"
+        }
+      ]
+    }
+  ]
+}
