@@ -98,11 +98,11 @@
         {
           "name": "qx-hybrid-0.1.19.aar",
           "url": "qx-hybrid-0.1.19.aar",
-          "size": 316118,
-          "sha512": "da2a8ccb4ee85705013734b38678b0d4a28e52c70b1bf11d168fc2c4d81c1d4478b8a616406d89923dcb5d3dbbba20bfc3524df7941c965064c643bc02284b00",
-          "sha256": "010b807903bae878538a71caf2e3869617c5c8dd89a420b98627f3aee6724d80",
-          "sha1": "82f08db72c3ac06e87f5de8deb0aaef6b2bdcb63",
-          "md5": "8d43edc0bc719e660ac4589c695a5f8d"
+          "size": 355717,
+          "sha512": "02b6edba2f9e11e7e4a0efa0a1b17e121ea15c2f99443357df7985e1c794d269c7ce024b534a81eb65bcfd9bec9fcc1b2569567e5e74b2c5566476dc8987a386",
+          "sha256": "cee917ea9431fd415dd5c65302384bb1871efb74b597d42cf14c15aba45c076f",
+          "sha1": "01667f1739bd7857135f3d39981242f32182f092",
+          "md5": "d39f7bcdbc9a96af9c423738a2781af3"
         }
       ]
     },
@@ -115,6 +115,13 @@
         "org.gradle.usage": "java-runtime"
       },
       "dependencies": [
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.6.2"
+          }
+        },
         {
           "group": "androidx.appcompat",
           "module": "appcompat",
@@ -190,11 +197,11 @@
         {
           "name": "qx-hybrid-0.1.19.aar",
           "url": "qx-hybrid-0.1.19.aar",
-          "size": 316118,
-          "sha512": "da2a8ccb4ee85705013734b38678b0d4a28e52c70b1bf11d168fc2c4d81c1d4478b8a616406d89923dcb5d3dbbba20bfc3524df7941c965064c643bc02284b00",
-          "sha256": "010b807903bae878538a71caf2e3869617c5c8dd89a420b98627f3aee6724d80",
-          "sha1": "82f08db72c3ac06e87f5de8deb0aaef6b2bdcb63",
-          "md5": "8d43edc0bc719e660ac4589c695a5f8d"
+          "size": 355717,
+          "sha512": "02b6edba2f9e11e7e4a0efa0a1b17e121ea15c2f99443357df7985e1c794d269c7ce024b534a81eb65bcfd9bec9fcc1b2569567e5e74b2c5566476dc8987a386",
+          "sha256": "cee917ea9431fd415dd5c65302384bb1871efb74b597d42cf14c15aba45c076f",
+          "sha1": "01667f1739bd7857135f3d39981242f32182f092",
+          "md5": "d39f7bcdbc9a96af9c423738a2781af3"
         }
       ]
     },
@@ -210,11 +217,11 @@
         {
           "name": "qx-hybrid-0.1.19-sources.jar",
           "url": "qx-hybrid-0.1.19-sources.jar",
-          "size": 110608,
-          "sha512": "f93c2bab18f913b462ea1d5afc8f8029be32badc6ebfeec5470ed00e462ae7ed776c4ef14e7aa13353b27cf56c6d7384674ff6fe78c792993e5b5cbf3d76a9c5",
-          "sha256": "88f5097edf5653733649bdc014c0d184d82c86fbdad09c05f466c2e322be01fa",
-          "sha1": "b90de154710805684d7d7761b9868403a87a4c78",
-          "md5": "82f8a537a2ea79f2493a478cfcfb7d64"
+          "size": 122470,
+          "sha512": "4c0ae7651c8ddf849b369a7c9a9431c3cee0544279f3e0677eafaa2eee6395c48db833a3581bdd303072ef87c4bb297c5621560f00a18b487ede4d7dd9511613",
+          "sha256": "6eb6614b66898a83638121f23d9cba1d0e6437b3faca509a3eebc45cccf075b6",
+          "sha1": "b8c1eadff3301090d965a138fe43a5839ba31169",
+          "md5": "add49aef66293cb2cf61ef0e5b795696"
         }
       ]
     }
