@@ -98,11 +98,11 @@
         {
           "name": "qx-hybrid-0.2.2.aar",
           "url": "qx-hybrid-0.2.2.aar",
-          "size": 422479,
-          "sha512": "32d8016b0d0b449db4145383d4084e8b412980687dccf75e1a0a08cb09dc849127fb4550924db208ca22d0cd4f6bb91ec438f02c60761ce1b0da47b1ca73c45e",
-          "sha256": "e8bccfc61f4808931b32364ebe3dd3571d426f825f9260da2a929cdbf91bc80c",
-          "sha1": "96952da7317ab8891f0a15e26db3c1c39e1cb791",
-          "md5": "7c491663a566c0f6766581bcd7fb389d"
+          "size": 423740,
+          "sha512": "5b53265b804073dbef52c7f37a8ba643eee66556097f7222208c0a940f44ce5b0589ec73127fe5c1fb34503d0cfc88b2a8733ae4ceae1ff325cb9f917410f32a",
+          "sha256": "5450f119d6acf10ee2d2ed7378553d5bab6e8fb57ad12bf5ef5bb9ae8769472b",
+          "sha1": "4291cb350363329b5fc141796bb4685d817afca6",
+          "md5": "5b94d3113f737c894e90934c9e7706f9"
         }
       ]
     },
@@ -197,11 +197,11 @@
         {
           "name": "qx-hybrid-0.2.2.aar",
           "url": "qx-hybrid-0.2.2.aar",
-          "size": 422479,
-          "sha512": "32d8016b0d0b449db4145383d4084e8b412980687dccf75e1a0a08cb09dc849127fb4550924db208ca22d0cd4f6bb91ec438f02c60761ce1b0da47b1ca73c45e",
-          "sha256": "e8bccfc61f4808931b32364ebe3dd3571d426f825f9260da2a929cdbf91bc80c",
-          "sha1": "96952da7317ab8891f0a15e26db3c1c39e1cb791",
-          "md5": "7c491663a566c0f6766581bcd7fb389d"
+          "size": 423740,
+          "sha512": "5b53265b804073dbef52c7f37a8ba643eee66556097f7222208c0a940f44ce5b0589ec73127fe5c1fb34503d0cfc88b2a8733ae4ceae1ff325cb9f917410f32a",
+          "sha256": "5450f119d6acf10ee2d2ed7378553d5bab6e8fb57ad12bf5ef5bb9ae8769472b",
+          "sha1": "4291cb350363329b5fc141796bb4685d817afca6",
+          "md5": "5b94d3113f737c894e90934c9e7706f9"
         }
       ]
     },
@@ -217,11 +217,11 @@
         {
           "name": "qx-hybrid-0.2.2-sources.jar",
           "url": "qx-hybrid-0.2.2-sources.jar",
-          "size": 140105,
-          "sha512": "feb36a32e8c2e09c0b73404ca20afae0c71d2a6904313f701f8cd59f2f26ffdaa1782155d8aea42c85b80cfe7181c71494b116c9527cce49dab9a2034055dc1c",
-          "sha256": "c77c51449a7bbaa54afbb71c84372bcd51738216d79375ad797501fafd5c625c",
-          "sha1": "5ae5b169e6c9d18ceedee615dcee66d21162d35c",
-          "md5": "ecf1f59a7c6ac404bf1b555c87201105"
+          "size": 141012,
+          "sha512": "81e0d810c472ba5f96d1ad8b16dcc33213e28f35af9219e0bc476b8c956eae8579fc21e95ceedc3a733f5af21f7fe547450a5d96df9122500cf436ed8b447317",
+          "sha256": "b67734d080d6b1c779f241576a5e6715241301b788b81f969442be26e6749772",
+          "sha1": "d6cf384c34bcd27b474b0b43304bbf38aacbee89",
+          "md5": "c3bab503069ef4822b4931e43d0d48be"
         }
       ]
     }
